@@ -2,19 +2,23 @@
 
 [![Agile Flight Emerges from Multi-Agent Competitive Racing](AgileFlight_CoverImage.png)](https://youtu.be/AIUfCbEJX6E)
 
-This repository contains the code for training and evaluating Our multi-agent quadcopter racing policy in the paper, [Agile Flight Emerges from Multi-Agent Competitive Racing](AgileFlightEmergesMultiAgentCompetition.pdf).
+This repository contains the code for training and evaluating Our multi-agent quadcopter racing policy in the paper, [Agile Flight Emerges from Multi-Agent Competitive Racing](https://arxiv.org/abs/2512.11781).
 In order to train the Dense Single (DS) and Sparse Single (SS) policies, please navigate to the [AgileFlight_SingleAgent branch](https://github.com/Jirl-upenn/AgileFlight_MultiAgent/tree/AgileFlight_SingleAgent).
 ## Paper and Video
 
-Paper: [PDF](AgileFlightEmergesMultiAgentCompetition.pdf)
+Paper: [arXiv](https://arxiv.org/abs/2512.11781)
 
 Video: [Youtube](https://youtu.be/AIUfCbEJX6E)
 
 ```bibtex
-@article{pasumarti2025agileflightemergesmultiagentcompetitiveracing,
-  title={Agile Flight Emerges from Multi-Agent Competitive Racing},
-  author={Pasumarti, Bianchi, Loquercio},
-  year={2025}
+@misc{pasumarti2025agileflightemergesmultiagent,
+      title={Agile Flight Emerges from Multi-Agent Competitive Racing}, 
+      author={Vineet Pasumarti and Lorenzo Bianchi and Antonio Loquercio},
+      year={2025},
+      eprint={2512.11781},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2512.11781}, 
 }
 ```
 
@@ -33,8 +37,8 @@ Video: [Youtube](https://youtu.be/AIUfCbEJX6E)
 
 ```bash
 # It is critical that the project repo and the Isaac Lab directory are at the same level
-git clone -b AgileFlight_MultiAgent https://github.com/Jirl-upenn/isaac_quad_sim2real.git
-cd isaac_quad_sim2real
+git clone https://github.com/Jirl-upenn/AgileFlight_MultiAgent.git
+cd AgileFlight_MultiAgent
 ```
 
 2. Create and activate your Isaac Lab v2.1.0 conda environment ([Isaac Lab installation guide](https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/index.html))
